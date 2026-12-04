@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>f22 sim</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <canvas id="hud"></canvas>
+  <div id="ov"><div id="ovc">
+    <h1>F22 Raptor</h1>
+    <p>flight dynamics within a procedurally generated world</p>
+    <table>
+      <tr><td><b>W / ↑</b></td><td>Stick forward (nose down)</td></tr>
+      <tr><td><b>S / ↓</b></td><td>Stick back (nose up)</td></tr>
+      <tr><td><b>A / ←  D / →</b></td><td>Roll left / right</td></tr>
+      <tr><td><b>Q / E</b></td><td>Rudder left / right</td></tr>
+      <tr><td><b>R / F</b></td><td>Throttle up / down (above 80% = afterburner)</td></tr>
+      <tr><td><b>B</b></td><td>Airbrake</td></tr>
+      <tr><td><b>P · H · Enter</b></td><td>Pause · toggle HUD · restart</td></tr>
+    </table>
+    <p>Bank and pull to turn. Mind your angle of attack and the terrain.</p>
+    <p><b>Press any key to take off</b></p>
+  </div></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
